@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minecraft World</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #182b19;
+    color: white;
+}
+
+header {
+    background: #294d25;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 35px;
+    color: #a5f56a;
+}
+
+nav {
+    background: #111;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #7cdb48;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(#0008,#0009),
+    url('https://images.unsplash.com/photo-1607513746994-51f730a44832?w=1400');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h2 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+button {
+    background: #58a832;
+    color: white;
+    padding: 14px 28px;
+    border: none;
+    cursor: pointer;
+    font-size: 17px;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #34751c;
+}
+
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background: #294d25;
+    padding: 25px;
+    width: 260px;
+    border-radius: 10px;
+}
+
+.card h3 {
+    color: #a5f56a;
+    margin-bottom: 15px;
+}
+
+footer {
+    background: #111;
+    padding: 20px;
+    text-align: center;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>⛏ MINECRAFT WORLD</h1>
+    <p>Explore • Build • Survive</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#modes">Game Modes</a>
+    <a href="#features">Features</a>
+</nav>
+
+<div class="hero" id="home">
+    <h2>Welcome to Minecraft World</h2>
+    <p>Build Your Dream World and Explore Amazing Adventures!</p>
+    <button onclick="explore()">Explore Now</button>
+</div>
+
+<section id="about">
+    <h2>About Minecraft</h2>
+    <p style="margin-top:20px; line-height:1.8;">
+        Minecraft is an amazing sandbox game where players
+        can build houses, explore worlds, collect resources
+        and enjoy exciting adventures.
+        Create your own world with unlimited imagination!
+    </p>
+</section>
+
+<section id="modes">
+    <h2>Game Modes</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Survival Mode</h3>
+            <p>Collect resources, build shelters and survive challenges.</p>
+        </div>
+
+        <div class="card">
+            <h3>Creative Mode</h3>
+            <p>Build amazing buildings with unlimited resources.</p>
+        </div>
+
+        <div class="card">
+            <h3>Adventure Mode</h3>
+            <p>Explore mysterious places and discover new adventures.</p>
+        </div>
+    </div>
+</section>
+
+<section id="features">
+    <h2>Minecraft Features</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>🏡 Building</h3>
+            <p>Create houses, castles and beautiful cities.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌍 Exploration</h3>
+            <p>Discover forests, oceans, caves and villages.</p>
+        </div>
+
+        <div class="card">
+            <h3>⚔ Adventure</h3>
+            <p>Meet different creatures and explore new worlds.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Minecraft World | Fan-made Website</p>
+    <p>Created with HTML, CSS and JavaScript</p>
+</footer>
+
+<script>
+function explore() {
+    alert("Welcome to Minecraft World! Let the adventure begin!");
+}
+</script>
+
+</body>
+</html>
